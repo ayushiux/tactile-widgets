@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>The Olivey Studio — 6 Tactile Widget Concepts</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="board-head">
+    <h1>6 Non-Water Tactile Widget Concepts</h1>
+    <span>@theoliveystudio UI Exploration</span>
+  </header>
+
+  <main class="grid" id="concept-grid">
+    <!-- 1. Melting Ice Focus Timer -->
+    <article class="concept-cell" id="card-1">
+      <div class="widget-frame">
+        <canvas id="c-ice" width="720" height="720"></canvas>
+        <div class="w-header" style="color:#1b2838;">
+          <div>
+            <div class="w-title">Focus</div>
+            <div class="w-sub" id="sub-ice">Deep work block</div>
+          </div>
+          <button type="button" class="w-pill" id="btn-ice" style="background:#162a44;color:#eef7ff;">
+            <i data-lucide="pause"></i><span>Pause</span>
+          </button>
+        </div>
+      </div>
+      <div class="concept-meta">
+        <span class="concept-name">1. Melting Ice Block</span>
+        <a class="concept-link" href="melting-ice.html"><span>Open solo</span><i data-lucide="arrow-up-right"></i></a>
+      </div>
+    </article>
+
+    <!-- 2. Sunlit Lava Lamp Mood -->
+    <article class="concept-cell" id="card-2">
+      <div class="widget-frame">
+        <canvas id="c-lava" width="720" height="720"></canvas>
+        <div class="w-header" style="color:#fff4e2;">
+          <div>
+            <div class="w-title">Energy</div>
+            <div class="w-sub" id="sub-lava">Warm &amp; steady</div>
+          </div>
+          <button type="button" class="w-pill" id="btn-lava" style="background:#ffd359;color:#2c1208;">
+            <i data-lucide="flame"></i><span>Warm</span>
+          </button>
+        </div>
+        <div class="mood-bar" id="lava-moods">
+          <button type="button" class="mood-chip" data-mood="calm">Calm</button>
+          <button type="button" class="mood-chip active" data-mood="warm">Warm</button>
+          <button type="button" class="mood-chip" data-mood="spark">Spark</button>
+        </div>
+      </div>
+      <div class="concept-meta">
+        <span class="concept-name">2. Sunlit Lava Lamp</span>
+        <a class="concept-link" href="lava-lamp.html"><span>Open solo</span><i data-lucide="arrow-up-right"></i></a>
+      </div>
+    </article>
+
+    <!-- 3. Apothecary Marble & Coin Savings Jar -->
+    <article class="concept-cell" id="card-3">
+      <div class="widget-frame">
+        <canvas id="c-jar" width="720" height="720"></canvas>
+        <div class="w-header" style="color:#26201a;">
+          <div>
+            <div class="w-title">Tokyo Fund</div>
+            <div class="w-sub" id="sub-jar">$280 to goal</div>
+          </div>
+          <button type="button" class="w-pill" id="btn-jar" style="background:#243527;color:#f4f0e4;">
+            <i data-lucide="plus"></i><span>$25</span>
+          </button>
+        </div>
+      </div>
+      <div class="concept-meta">
+        <span class="concept-name">3. Apothecary Savings Jar</span>
+        <a class="concept-link" href="savings-jar.html"><span>Open solo</span><i data-lucide="arrow-up-right"></i></a>
+      </div>
+    </article>
+
+    <!-- 4. Twilight Soap Bubbles Sleep Tracker -->
+    <article class="concept-cell" id="card-4">
+      <div class="widget-frame">
+        <canvas id="c-bubbles" width="720" height="720"></canvas>
+        <div class="w-header" style="color:#eef3ff;">
+          <div>
+            <div class="w-title">Sleep</div>
+            <div class="w-sub" id="sub-bubbles">30 min to target</div>
+          </div>
+          <button type="button" class="w-pill" id="btn-bubbles" style="background:#dcebff;color:#101c42;">
+            <i data-lucide="moon"></i><span>+ 1 hr</span>
+          </button>
+        </div>
+      </div>
+      <div class="concept-meta">
+        <span class="concept-name">4. Twilight Soap Bubbles</span>
+        <a class="concept-link" href="soap-bubbles.html"><span>Open solo</span><i data-lucide="arrow-up-right"></i></a>
+      </div>
+    </article>
+
+    <!-- 5. Matcha Sand Terrarium Pomodoro -->
+    <article class="concept-cell" id="card-5">
+      <div class="widget-frame">
+        <canvas id="c-sand" width="720" height="720"></canvas>
+        <div class="w-header" style="color:#23311c;">
+          <div>
+            <div class="w-title">Breathe</div>
+            <div class="w-sub" id="sub-sand">Round 3 of 4</div>
+          </div>
+          <button type="button" class="w-pill" id="btn-sand" style="background:#233c20;color:#eff7e1;">
+            <i data-lucide="wind"></i><span>Pour</span>
+          </button>
+        </div>
+      </div>
+      <div class="concept-meta">
+        <span class="concept-name">5. Matcha Sand Terrarium</span>
+        <a class="concept-link" href="matcha-sand.html"><span>Open solo</span><i data-lucide="arrow-up-right"></i></a>
+      </div>
+    </article>
+
+    <!-- 6. Courtyard Koi Pond Steps -->
+    <article class="concept-cell" id="card-6">
+      <div class="widget-frame">
+        <canvas id="c-koi" width="720" height="720"></canvas>
+        <div class="w-header" style="color:#f4fbfc;">
+          <div>
+            <div class="w-title">Steps</div>
+            <div class="w-sub" id="sub-koi">2,580 to 10k</div>
+          </div>
+          <button type="button" class="w-pill" id="btn-koi" style="background:#fff6e6;color:#153642;">
+            <i data-lucide="footprints"></i><span>+ 1k</span>
+          </button>
+        </div>
+      </div>
+      <div class="concept-meta">
+        <span class="concept-name">6. Courtyard Koi Pond</span>
+        <a class="concept-link" href="koi-pond.html"><span>Open solo</span><i data-lucide="arrow-up-right"></i></a>
+      </div>
+    </article>
+  </main>
+
+  <script src="lucide.min.js"></script>
+  <script src="render.js"></script>
+  <div class="demo-cursor" id="demo-cursor" aria-hidden="true"></div>
+</body>
+</html>
